@@ -14,6 +14,9 @@ python demo.py         # run the demo
 ## Posts
 
 <!-- posts -->
+| Example | Post |
+|---|---|
+| [LLM GPU Memory Budget Calculator](gpu-memory-budgets-for-llm-inference-weights-kv-cache-activations/) | [GPU Memory Budgets for LLM Inference: Weights, KV Cache, Activations](https://kuldeepz.github.io/tinybrains-blog/posts/gpu-memory-budgets-for-llm-inference-weights-kv-cache-activations/) |
 <!-- /posts -->
 
 Released under the MIT license.
